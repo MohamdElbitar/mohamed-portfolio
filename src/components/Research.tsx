@@ -39,7 +39,7 @@ export function Research() {
           >
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-300 text-sm font-medium mb-6">
               <Network className="w-4 h-4" />
-              M.Sc. Researcher in Computer Science
+              M.Sc. Preliminary Studies Completed
             </div>
             
             <h3 className="text-2xl font-bold text-zinc-100 mb-2">Alexandria University</h3>

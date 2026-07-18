@@ -43,16 +43,16 @@ export function About() {
             className="space-y-6 text-zinc-400 leading-relaxed text-lg"
           >
             <p>
-              Mohamed is a Senior Backend Engineer with more than six years of experience building enterprise web applications, RESTful APIs, scalable database architectures, and secure backend systems.
+              I am a Senior Backend Engineer with more than six years of experience building enterprise web applications, RESTful APIs, scalable database architectures, and secure backend systems.
             </p>
             <p>
-              His main expertise is PHP and Laravel, supported by strong experience in PostgreSQL, MySQL, Redis, Docker, Linux, AWS, API security, caching, performance optimization, and distributed systems.
+              My main expertise is PHP and Laravel, supported by strong experience in PostgreSQL, MySQL, Redis, Docker, Linux, AWS, API security, caching, performance optimization, and distributed systems.
             </p>
             <p>
-              Alongside his engineering career, he has more than seven years of academic and teaching experience. He has taught programming, object-oriented programming, algorithms, data structures, web development, machine learning, and artificial intelligence.
+              Alongside my engineering career, I have more than seven years of academic and teaching experience. I have taught programming, object-oriented programming, algorithms, data structures, web development, machine learning, and artificial intelligence.
             </p>
             <p>
-              He is also completing an M.Sc. in Computer Science at Alexandria University, with research focused on Machine Learning, Transformer models, Prior-Data Fitted Networks, meta-learning, and semi-supervised learning.
+              I completed the preliminary M.Sc. studies in Computer Science at Alexandria University and completed my research paper, which is currently in the publication process. My research focuses on Machine Learning, Transformer models, Prior-Data Fitted Networks, meta-learning, and semi-supervised learning.
             </p>
           </motion.div>
 
